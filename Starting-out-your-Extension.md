@@ -5,3 +5,5 @@ Extensions are data packs that adds more custom content to the Glacier Players. 
 Once you have an extension. You will put it into a save folder of your choice (can be found in whatever Minecraft instance you are using) and also have the Experimental AI data pack included in the world also otherwise your extension won't do anything.
 ***
 **Continue below**
+
+[Adding Content](https://github.com/Mobberode/MC-Experimental-AI-Mobberode/wiki/Adding-Content)
