@@ -6,4 +6,4 @@ Once you have an extension. You will put it into a save folder of your choice (c
 ***
 **Continue below**
 
-[Adding Content](https://github.com/Mobberode/MC-Experimental-AI-Mobberode/wiki/Adding-Content)
+**[Adding Content](https://github.com/Mobberode/MC-Experimental-AI-Mobberode/wiki/Adding-Content)**
