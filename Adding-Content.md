@@ -11,3 +11,9 @@ There will be a notification on startup that will be ran that uses the provided 
 **`data modify storage `expai_glacier_players.extensions extension_visuals` set value '{"text": "[ext_template] I am the one who loads again","color": "green"}'`**
 
 This is going to be used on startup as the notification and you can change it as much as you want in JSON. Just don't remove the `'` from the start and the end otherwise things will get messy.
+***
+## Names and Text Lines
+Make several folders that relate to a name/text type and in the json files for executing the functions for custom names/lines. You can customise how the functions are named for freedom. The only requirement is a json that leads to a function that has custom names or lines included. An example is in the template.
+***
+## Voice Lines
+This has the same steps as the above section but a resource pack is needed to provide the sounds and to note. The sound files need to be in the .ogg format and should be all lowercase for the file names. An example is in the template.
