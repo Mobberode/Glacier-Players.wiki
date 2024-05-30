@@ -17,7 +17,7 @@ Activates when the function for checking and setting food runs.
 
 You can add support for modded foods like "Beef Stew" from the Farmers Delight mod into the Glaciers!
 
-## Food Items
+## Drinkable Items (Potions or whatever is drinkable) 
 `expai_glacier_players > tags > function > extensions > inventory > drinks.json`
 
 Activates when the function for checking and setting drinks runs.
