@@ -1,6 +1,8 @@
 ## Names
 `expai_glacier_players > tags > function > extensions > names > get_names.json`
 
+Provides custom names for Glacier Players to use
+
 ## Text Types
 
 `expai_glacier_players > tags > function > extensions > speech > text > (whatever type here).json`
