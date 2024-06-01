@@ -3,25 +3,25 @@ You can code whatever you want based on the glacier actions and they will affect
 These are the variety of actions:
 
 ## Connect
-`expai_glacier_players > tags > function > extensions > player_init > connect.json`
+`glacier_players > tags > function > extensions > player_init > connect.json`
 
 Activates upon a Glacier joining the world.
 
 ## Respawn
-`expai_glacier_players > tags > function > extensions > player_init > respawn.json`
+`glacier_players > tags > function > extensions > player_init > respawn.json`
 
 Activates upon a Glacier respawning at a Spawn point in the world.
 
 ## Took Damage
-`expai_glacier_players > tags > function > extensions > damage > took_damage.json`
+`glacier_players > tags > function > extensions > damage > took_damage.json`
 
 Activates upon a Glacier taking damage.
 
 ## Took Starvation Damage
-`expai_glacier_players > tags > function > extensions > damage > took_starvation_damage.json`
+`glacier_players > tags > function > extensions > damage > took_starvation_damage.json`
 
 Activates upon a Glacier taking starvation damage.
 
 ***
 
-**Do note that the syntax is based on snapshot 24w21a!**
+**Do note that the syntax is based on 1.21 Pre-Release 2!**
