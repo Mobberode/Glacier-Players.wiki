@@ -6,4 +6,6 @@ Once you have an extension. You will put it into a save folder of your choice (c
 ***
 **Continue below**
 
+**[Extension Folders and Technicals](https://github.com/Mobberode/Glacier-Players/wiki/Extension-Load-and-Technicals)**
+
 **[Adding Content](https://github.com/Mobberode/MC-Experimental-AI-Mobberode/wiki/Adding-Content)**
