@@ -24,4 +24,4 @@ Activates upon a Glacier taking starvation damage.
 
 ***
 
-**Do note that the syntax is based on 1.21 Pre-Release 2!**
+**Do note that the syntax is based on 1.21!**
