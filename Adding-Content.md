@@ -5,26 +5,36 @@ Provides custom names for Glacier Players to use
 
 ## Text Types
 
-`glacier_players > tags > function > extensions > speech > text > (whatever type here).json`
+`glacier_players > tags > function > extensions > speech > text > get_(type)_contents.json`
 
 Text Types are `idle, death, poll, me, connect and disconnect` These will be for custom messages. An example is in the template.
 
 ## Voice Lines
 `glacier_players > tags > function > extensions > speech > voice > get_voice_contents.json`
 
-A Resource Pack is needed to provide the sounds and to note. The sound files need to be in the .ogg format and should be all lowercase for the file names. An example is in the template.
+A Resource Pack is needed to provide the sounds and to note. The sound files need to be in the `.ogg` format. An example is in the template.
 
 ## Food Items
 `glacier_players > tags > function > extensions > inventory > foods.json`
 
 Activates when the function for checking and setting food runs.
 
-You can add support for modded foods like "Beef Stew" from the Farmers Delight mod into the Glaciers!
+Support for modded foods like "Beef Stew" from the Farmers Delight mod via the function tag.
+`glacier_players\function\player\hunger\eat\food_inventory\success\get\get_set_food_info`
 
 ## Drinkable Items
 (Potions or whatever is drinkable)
 `glacier_players > tags > function > extensions > inventory > drinks.json`
 
 Activates when the function for checking and setting drinks runs.
+`glacier_players\function\player\hunger\eat\consume\properties\potion\set_effects`
 
-You can add support for modded drinks like a potion with a custom effect like "Explosive" into the Glaciers!
+Support for modded drinks like a potion with a custom effect like "Explosive" via the function tag.
+
+## Convert upon consumption Items
+`glacier_players > tags > function > extensions > inventory > foods_convert.json`
+
+Activates when the function for converting items into another runs.
+`glacier_players\function\player\hunger\eat\consume\convert\food_tree`
+
+Support for custom consumables that convert into another item via the function tag.
