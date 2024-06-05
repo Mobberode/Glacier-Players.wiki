@@ -9,3 +9,5 @@ Once you have an extension. You will put it into a save folder of your choice (c
 **[Extension Folders and Technicals](https://github.com/Mobberode/Glacier-Players/wiki/Extension-Load-and-Technicals)**
 
 **[Adding Content](https://github.com/Mobberode/MC-Experimental-AI-Mobberode/wiki/Adding-Content)**
+
+**[Coding Custom Content](https://github.com/Mobberode/Glacier-Players/wiki/Coding-Custom-Content)**
