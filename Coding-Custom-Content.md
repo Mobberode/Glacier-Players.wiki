@@ -22,6 +22,10 @@ Activates upon a Glacier taking damage.
 
 Activates upon a Glacier taking starvation damage.
 
+## Leveled Up
+`glacier_players > tags > function > extensions > experience > leveled_up.json`
+
+Activates upon a Glacier having the enough experience to level up.
 ***
 
 **Do note that the syntax is based on 1.21!**
