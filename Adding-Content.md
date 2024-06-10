@@ -7,7 +7,7 @@ Provides custom names for Glacier Players to use
 
 `glacier_players > tags > function > extensions > speech > text > get_(type)_contents.json`
 
-Text Types are `idle, death, poll, me, connect and disconnect` These will be for custom messages. An example is in the template.
+Text Types are `idle, death, poll, me, connect, response, panic and disconnect` These will be for custom messages. An example is in the template.
 
 ## Voice Lines
 `glacier_players > tags > function > extensions > speech > voice > get_voice_contents.json`
