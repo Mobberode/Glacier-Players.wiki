@@ -6,7 +6,7 @@ If you want your extension to have toolsets. Listed in the load function should 
 
 `scoreboard players set #ExtToolsEnabled glacier_players.extensions <value>`
 
-You can replace the <value> with a 0 to disable, 1 to enable. Simple!
+You can replace the `<value>` with a 0 to disable, 1 to enable. Simple!
 
 ## Setting your `toolset_function`
 Named as `mount_tool_info.mcfunction` in the template. You will find where you can change your `toolset_function`! This is what is listed in the template:
