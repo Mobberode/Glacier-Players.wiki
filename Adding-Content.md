@@ -38,3 +38,8 @@ Activates when the function for converting items into another runs.
 `glacier_players\function\player\hunger\eat\consume\convert\food_tree`
 
 Support for custom consumables that convert into another item via the function tag.
+
+## Consumable Properties
+`glacier_players > tags > function > extensions > inventory > food_properties.json`
+
+Makes food items that gives multiple effects when consumed easier to emulate
