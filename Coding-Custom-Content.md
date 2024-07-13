@@ -22,6 +22,11 @@ Activates upon a Glacier taking damage.
 
 Activates upon a Glacier taking starvation damage.
 
+## Totem Popped
+`glacier_players > tags > function > extensions > damage > totem_popped.json`
+
+Triggers when a Glacier pops their totem.
+
 ## Leveled Up
 `glacier_players > tags > function > extensions > experience > leveled_up.json`
 
