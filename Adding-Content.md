@@ -44,7 +44,7 @@ Support for custom consumables that convert into another item via the function t
 
 Makes food items that gives multiple effects when consumed easier to emulate
 
-### Item Tag: Custom Item 
+## Item Tag: Custom Item 
 `glacier_players > tools > misc > custom.json`
 
 Items that don't explicitly fit into the armour, tool or any other category should be in here.
