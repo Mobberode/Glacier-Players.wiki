@@ -1,3 +1,7 @@
+## Names, Texts and Voices
+
+You can append contents that are based in text Json. They can be in their own separate .mcfunction files.
+
 ## Names (Legacy)
 `glacier_players > tags > function > extensions > names > get_names.json`
 
