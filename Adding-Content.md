@@ -1,15 +1,15 @@
-## Names
+## Names (Legacy)
 `glacier_players > tags > function > extensions > names > get_names.json`
 
 Provides custom names for Glacier Players to use
 
-## Text Types
+## Text Types (Legacy)
 
 `glacier_players > tags > function > extensions > speech > text > get_(type)_contents.json`
 
 Text Types are `idle, death, poll, me, connect, response, panic, totem_popped and disconnect` These will be for custom messages. An example is in the template.
 
-## Voice Lines
+## Voice Lines (Legacy)
 `glacier_players > tags > function > extensions > speech > voice > get_voice_contents.json`
 
 A Resource Pack is needed to provide the sounds and to note. The sound files need to be in the `.ogg` format. An example is in the template.
