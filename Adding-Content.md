@@ -56,3 +56,8 @@ Items that don't explicitly fit into the armour, tool or any other category shou
 If it's met. It will run any function tag files that is involved
 
 `glacier_players > tags > function > extensions > inventory > equipment > misc.json`
+
+## Bed-affected Dimensions
+`glacier_players > tags > function > extensions > interactions > bed_affected_dimensions`
+
+Runs function(s) that checks for additional dimension(s)
