@@ -33,15 +33,15 @@ Triggers when a Glacier pops their totem.
 Activates upon a Glacier having the enough experience to level up.
 
 ## Wore Helmet
-glacier_players > tags > function > extensions > inventory > equipment > wore_helmet
+`glacier_players > tags > function > extensions > inventory > equipment > wore_helmet`
 
 ## Wore Chestplate
-glacier_players > tags > function > extensions > inventory > equipment > wore_chestplate
+`glacier_players > tags > function > extensions > inventory > equipment > wore_chestplate`
 
 ## Wore Leggings
-glacier_players > tags > function > extensions > inventory > equipment > wore_leggings
+`glacier_players > tags > function > extensions > inventory > equipment > wore_leggings`
 
 ## Wore Boots
-glacier_players > tags > function > extensions > inventory > equipment > wore_boots
+`glacier_players > tags > function > extensions > inventory > equipment > wore_boots`
 
 **Do note that the syntax is based on 1.22!**
