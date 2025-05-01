@@ -1,7 +1,4 @@
-## Names, Texts and Voices
-
-You can append contents that are based in text Json. They can be in their own separate .mcfunction files.
-
+# Function Tags
 ## Food Items
 `glacier_players > tags > function > extensions > inventory > foods`
 
@@ -32,34 +29,38 @@ Support for custom consumables that convert into another item via the function t
 
 Makes food items that gives multiple effects when consumed easier to emulate
 
-## Item Tag: Custom Item 
-`glacier_players > tags > item > tools > misc > custom`
-
-Items that don't explicitly fit into the armour, tool or any other category should be in here.
-
-If it's met. It will run any function tag files that is involved
-
-`glacier_players > tags > function > extensions > inventory > equipment > misc`
-
 ## Bed-affected Dimensions
 `glacier_players > tags > function > extensions > interactions > bed_affected_dimensions`
 
 Runs function(s) that checks for additional dimension(s)
 
-## Item Tag: Spawn Eggs 
+# Item Tags
+## Custom Equipment Item
+`glacier_players > tags > item > tools > misc > custom`
+
+Items that don't explicitly fit into the armour, tool or any other category should be in here.
+
+If it's met. It will run any function tag files that is contained in
+`glacier_players > tags > function > extensions > inventory > equipment > misc`
+
+## Spawn Eggs 
 `glacier_players > tags > item > tools > misc > spawn_eggs`
 
 Support for additional spawn eggs.
 
-## Item Tag: Converts to Bowl
+## Converts to Bowl
 `glacier_players > tags > item > converts_to > bowl`
 
-## Item Tag: Converts to Bucket
+## Converts to Bucket
 `glacier_players > tags > item > converts_to > bucket`
 
-## Item Tag: Converts to Glass Bottle
+## Converts to Glass Bottle
 `glacier_players > tags > item > converts_to > glass_bottle`
 
+# Legacy (R17<)
+### Names, Texts and Voices
+
+You can append contents that are based in text Json. They can be in their own separate .mcfunction files.
 ## Names (Legacy)
 `glacier_players > tags > function > extensions > names > get_names`
 
