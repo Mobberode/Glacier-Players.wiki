@@ -8,6 +8,10 @@ In `your_extension_namespace/data/extension_namespace/functions` There should be
 ## Notification on Extension Load
 There will be a notification on startup that will be ran that uses the provided storage contents of `expai_glacier_players.extensions extension_visuals`
 
-**`data modify storage `glacier_players.extensions extension_visuals` set value '{"text": "[ext_template] I am the one who loads again","color": "green"}'`**
+Release 19<
+**`data modify storage `glacier_players.extensions extension_visuals` set value '{"text":"[ext_template] I am the one who loads again","color": "green"}'`**
 
-This is going to be used on startup as the notification and you can change it as much as you want in JSON. Just don't remove the `'` from the start and the end otherwise things will get messy.
+Release >20
+**`data modify storage `glacier_players:extensions extension_visuals` set value {text:"[ext_template] I am the one who loads again",color: green}`**
+
+This is going to be used on startup as the notification, and you can change it as much as you want in JSON or SNBT depending on the release.
