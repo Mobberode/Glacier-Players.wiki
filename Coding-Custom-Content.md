@@ -43,3 +43,47 @@ Activates upon a Glacier having the enough experience to level up.
 
 ## Wore Boots
 `function > extensions > inventory > equipment > wore_boots`
+
+## Inventory Modes
+`function > extensions > inventory > modes`
+
+Activates when modes are checked to allow custom mode types to run if applicable.
+
+## Subthinker
+`function > extensions > sub_thinker`
+
+## Thinker
+`function > extensions > thinker`
+
+## Afterthinker
+`funcoion > extensions > after_thinker`
+
+## Custom Rotation
+`function > extensions > creative > rotation_custom`
+
+Used for checking a rotation type that's not a part of the 4 existing rotation types.
+
+## Custom Modifiers
+`function > extensions > creative > modifiers_custom`
+
+Used for modifying how a block will be placed.
+
+## Equipment Slot Check
+`function > extensions > inventory > equipment > slot_check`
+
+Checks for custom slots (ex:trinkets)
+
+## Set Waypoint
+`function > extensions > behaviour > player_init > set_waypoint`
+
+Activates when the Glacier has set its own waypoint to be seen on the locator bar
+
+## Visual Counts
+`function > visual_counts`
+
+Activates to give visual statistics.
+
+## Equipment Slot Group Check
+`function > extensions > inventory > equipment > slot_group_check`
+
+Checks for a group of slots.
