@@ -57,22 +57,24 @@ Support for additional spawn eggs.
 ## Converts to Glass Bottle
 `glacier_players > tags > item > converts_to > glass_bottle`
 
-# Legacy (R17<)
+# Legacy
 ### Names, Texts and Voices
 
-You can append contents that are based in text Json. They can be in their own separate .mcfunction files.
-## Names (Legacy)
+These are only used for Releases 17<
+
+You can append contents that are based in text json. They can be in their own separate .mcfunction files.
+## Names
 `glacier_players > tags > function > extensions > names > get_names`
 
 Provides custom names for Glacier Players to use
 
-## Text Types (Legacy)
+## Text Types
 
 `glacier_players > tags > function > extensions > speech > text > get_(type)_contents`
 
 Text Types are `idle, death, poll, me, connect, response, panic, totem_popped and disconnect` These will be for custom messages. An example is in the template.
 
-## Voice Lines (Legacy)
+## Voice Lines
 `glacier_players > tags > function > extensions > speech > voice > get_voice_contents`
 
 A Resource Pack is needed to provide the sounds and to note. The sound files need to be in the `.ogg` format. An example is in the template.
