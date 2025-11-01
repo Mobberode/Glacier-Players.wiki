@@ -24,11 +24,6 @@ Activates when the function for converting items into another runs.
 
 Support for custom consumables that convert into another item via the function tag.
 
-## Consumable Properties
-`glacier_players > tags > function > extensions > inventory > food_properties`
-
-Makes food items that gives multiple effects when consumed easier to emulate
-
 ## Bed-affected Dimensions
 `glacier_players > tags > function > extensions > interactions > bed_affected_dimensions`
 
@@ -58,23 +53,32 @@ Support for additional spawn eggs.
 `glacier_players > tags > item > converts_to > glass_bottle`
 
 # Legacy
-### Names, Texts and Voices
+## Function Tags
+### Hunger
 
-These are only used for Releases 17<
+Used for Releases 23 or under.
+#### Consumable Properties
+`glacier_players > tags > function > extensions > inventory > food_properties`
+
+Makes food items that gives multiple effects when consumed easier to emulate
+
+### Visual Storage
+
+These are only used for Releases 17 or under.
 
 You can append contents that are based in text json. They can be in their own separate .mcfunction files.
-## Names
+#### Names
 `glacier_players > tags > function > extensions > names > get_names`
 
 Provides custom names for Glacier Players to use
 
-## Text Types
+#### Text Types
 
 `glacier_players > tags > function > extensions > speech > text > get_(type)_contents`
 
 Text Types are `idle, death, poll, me, connect, response, panic, totem_popped and disconnect` These will be for custom messages. An example is in the template.
 
-## Voice Lines
+#### Voice Lines
 `glacier_players > tags > function > extensions > speech > voice > get_voice_contents`
 
 A Resource Pack is needed to provide the sounds and to note. The sound files need to be in the `.ogg` format. An example is in the template.
